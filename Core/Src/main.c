@@ -129,9 +129,9 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    //HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_0);  // LD1 green
-	//HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_7);    // LD2 blue
-	HAL_GPIO_TogglePin(GPIOB, LD3_Pin);    // red
+    //HAL_GPIO_TogglePin(GPIOB, GPIinPIN_0);  // LD1 green
+	HAL_GPIO_TogglePin(GPIOB, LD2_Pin);    // LD2 blue GPIO_PIN_7
+	//HAL_GPIO_TogglePin(GPIOB, LD3_Pin);    // red
     HAL_Delay(500);
 
     /* USER CODE END WHILE */

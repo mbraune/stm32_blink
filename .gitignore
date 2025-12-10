@@ -9,6 +9,7 @@ Release/
 .project
 .cproject
 .launch
+.vscode/
 
 # Build outputs
 *.elf

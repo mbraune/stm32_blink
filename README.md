@@ -12,3 +12,11 @@ generate code -> creates .project
 
 #### STM32CubeIDE (or STM32Cube for VS Code)
 open generated .project
+
+(hide information center)
+
+Menu : Window -> Open perspective -> C/C++
+
+Menu : Project Build all
+
+..
